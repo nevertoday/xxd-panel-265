@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 265｜Botanical Emblem: compresses the subject of a photo into one small symbolic mark like a badge, seal or emotional logo — a simplified, rounded, gentle outline embraced by a protective ring of flowers, leaves, halos or natural motifs that suggest companionship, care, growth or memory, drawn with fine hand lines, soft watercolour, light paper texture and imperfect edges in a naive yet restrained manner, in a soft clear palette of powder blue, misty violet, cream, plant green, pale yellow and soft coral from the photo, a single visual centre in extreme white space, and one tiny word or symbolic note. Not a commercial logo template or cartoon icon. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-265 or asks for whimsical botanical emblem, folk mark or watercolour badge design from a photo.",
-  "short_description": "植物徽记：把照片主体收成一枚花叶围合的小型徽记，悬在极端留白里",
+  "short_description": "细枝小花环·水彩手绘·花店封口贴：把照片主体收成一枚花叶围合的小型徽记，悬在极端留白里",
   "zh-CN": {
-    "name": "植物徽记",
+    "name": "细枝小花环·水彩手绘·花店封口贴",
+    "old_name": "植物徽记",
+    "open": "一圈留着开口的细枝花环，把花草拢在纸中央，底下还落着极细的小字，看着像香薰瓶上的手工私标。",
+    "points": [
+      {
+        "title": "圆环顶上留了个透气口",
+        "text": "从麦田里挑出来的三穗麦子，在中间聚得很紧实，外圈的两道细弧却在顶上断开了，还有麦粒飘到线外。靠顶上这一断，再加上出圈的麦粒，整枚圆环立马就松快下来了。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "环顶那点暖黄是借来的",
+        "text": "荷花那张，环口正中点了个小金圆，跟底下的荷花上下配着对。这抹暖黄是从原图花瓣底下那点暖光里借来的，它和花底的黄上下接上，就把粉荷和「心向光」扣成了一处。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "只挑一枝主体放在中央，图案占纸面不到一半，外圈的细枝在顶上留出开口，小字隔开一段落在底下。空白留足了，圆环又不封死，图案自然就有手工味，不会显得僵硬。",
+    "trick_prompt": "米白水彩纸大面积留白，中央用淡彩画单一主体，占画面不到一半；外围用细枝或断口弧线围成开放圆环，色彩从主体提纯，底部隔开配极细小字。",
+    "when": "拍花草枝叶的时候用，比如玫瑰、银杏、迷迭香，或者拍贝壳、果实这类小物。",
     "tagline": "把照片主体收成一枚花叶围合的小徽记，像一个被保存下来的私人印记。",
     "look": "主体只留最核心的识别元素，简化成圆润、温柔的轮廓，再被花朵、枝叶、光环或自然纹样轻轻围起来，像一层守护；这些植物表达陪伴、生长或记忆，不是随手堆上的花草。用细腻的手绘线、柔和水彩、轻微纸纹和不完美的边缘画成，带一点稚拙感，但很克制。颜色从照片取，调成粉蓝、雾紫、奶油白、植物绿、浅黄、柔珊瑚这样清透亲和的几种。整个下半只有这一个小符号，居中、偏心或轻轻漂浮在大片空白里，旁边可以有一个极短的词或小注记。",
     "traits": ["植物徽记", "象征标志", "植物围合", "小符号", "极端留白", "柔和水彩"],
