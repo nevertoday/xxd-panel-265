@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 265｜Botanical Emblem
+# XXD Panel 265｜Twig Wreath · Hand-Painted Watercolour · Florist's Seal
 
 **Turns your subject into a small emblem embraced by flowers and leaves, like a long-kept private mark.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+An open ring of fine branches gathers the flowers and leaves in the middle of the paper, with tiny lettering set below. It has the feel of a little handmade label on a fragrance bottle.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="A breathing gap at the top"><br><strong>A breathing gap at the top</strong><br>In the wheat-field image, three wheat ears are gathered tightly in the centre. Two fine arcs break at the top of the ring, and a few grains drift beyond the lines. That gap, with the grains slipping outside, gives the whole ring room to breathe.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A borrowed touch of warm yellow"><br><strong>A borrowed touch of warm yellow</strong><br>In the lotus image, a small golden circle sits at the centre of the ring's opening, aligned above the lotus. That warm yellow comes from the glow beneath the petals in the original photo. The warm yellow at the top of the ring lines up with the yellow beneath the flower, tying the pink lotus to “心向光” (the heart turning towards the light).</td>
+  </tr>
+</table>
+
+**Steal this trick:** Choose just one subject and place it in the centre, taking up less than half the paper. Leave a gap at the top of the fine-branch ring around it, and set tiny lettering below with a little space in between. With plenty of blank space and a ring that stays open, the design feels handmade instead of stiff.
+
+Copy this line:
+
+> Plenty of blank space on ivory watercolour paper; paint a single subject in the centre with light washes, taking up less than half the image; surround it with fine branches or broken arcs forming an open ring; draw the colours from the subject and place very small lettering at the bottom, separated by a little space.
+
+**When to use it:** Use this when photographing flowers, leaves or branches, such as roses, ginkgo or rosemary, or small things like shells and fruit.
+
+**Formerly:** Botanical Emblem<br>**Keywords:** Botanical emblem · Symbolic mark · Plant surround · Small symbol · Extreme white space · Soft watercolour
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 265 prompt.
 
-- **What it looks like:** The subject keeps only its core identifying features, simplified into a rounded, gentle outline and lightly encircled by flowers, leaves, a halo or natural motifs like a protective layer; the plants speak of companionship, growth or memory rather than being scattered decoration. It is drawn with fine hand lines, soft watercolour, light paper texture and imperfect edges, a little naïve yet restrained. Colours come from the photo and are tuned into a few clear, friendly ones such as powder blue, misty violet, cream, plant green, pale yellow and soft coral. This one small symbol is the only centre, sitting centred, off-centre or gently floating in wide white space, with perhaps one very short word or tiny note nearby.
-- **Keywords:** Botanical emblem · Symbolic mark · Plant surround · Small symbol · Extreme white space · Soft watercolour
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

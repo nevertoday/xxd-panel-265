@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 265｜Botanical Emblem: compresses the subject of a photo into one small symbolic mark like a badge, seal or emotional logo — a simplified, rounded, gentle outline embraced by a protective ring of flowers, leaves, halos or natural motifs that suggest companionship, care, growth or memory, drawn with fine hand lines, soft watercolour, light paper texture and imperfect edges in a naive yet restrained manner, in a soft clear palette of powder blue, misty violet, cream, plant green, pale yellow and soft coral from the photo, a single visual centre in extreme white space, and one tiny word or symbolic note. Not a commercial logo template or cartoon icon. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-265 or asks for whimsical botanical emblem, folk mark or watercolour badge design from a photo.",
+  "skill_description": "XXD Panel 265｜Twig Wreath · Hand-Painted Watercolour · Florist's Seal: compresses the subject of a photo into one small symbolic mark like a badge, seal or emotional logo — a simplified, rounded, gentle outline embraced by a protective ring of flowers, leaves, halos or natural motifs that suggest companionship, care, growth or memory, drawn with fine hand lines, soft watercolour, light paper texture and imperfect edges in a naive yet restrained manner, in a soft clear palette of powder blue, misty violet, cream, plant green, pale yellow and soft coral from the photo, a single visual centre in extreme white space, and one tiny word or symbolic note. Not a commercial logo template or cartoon icon. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-265 or asks for whimsical botanical emblem, folk mark or watercolour badge design from a photo.",
   "short_description": "细枝小花环·水彩手绘·花店封口贴：把照片主体收成一枚花叶围合的小型徽记，悬在极端留白里",
   "zh-CN": {
     "name": "细枝小花环·水彩手绘·花店封口贴",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Botanical Emblem",
+    "name": "Twig Wreath · Hand-Painted Watercolour · Florist's Seal",
+    "old_name": "Botanical Emblem",
+    "open": "An open ring of fine branches gathers the flowers and leaves in the middle of the paper, with tiny lettering set below. It has the feel of a little handmade label on a fragrance bottle.",
+    "points": [
+      {
+        "title": "A breathing gap at the top",
+        "text": "In the wheat-field image, three wheat ears are gathered tightly in the centre. Two fine arcs break at the top of the ring, and a few grains drift beyond the lines. That gap, with the grains slipping outside, gives the whole ring room to breathe.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "A borrowed touch of warm yellow",
+        "text": "In the lotus image, a small golden circle sits at the centre of the ring's opening, aligned above the lotus. That warm yellow comes from the glow beneath the petals in the original photo. The warm yellow at the top of the ring lines up with the yellow beneath the flower, tying the pink lotus to “心向光” (the heart turning towards the light).",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "Choose just one subject and place it in the centre, taking up less than half the paper. Leave a gap at the top of the fine-branch ring around it, and set tiny lettering below with a little space in between. With plenty of blank space and a ring that stays open, the design feels handmade instead of stiff.",
+    "trick_prompt": "Plenty of blank space on ivory watercolour paper; paint a single subject in the centre with light washes, taking up less than half the image; surround it with fine branches or broken arcs forming an open ring; draw the colours from the subject and place very small lettering at the bottom, separated by a little space.",
+    "when": "Use this when photographing flowers, leaves or branches, such as roses, ginkgo or rosemary, or small things like shells and fruit.",
     "tagline": "Turns your subject into a small emblem embraced by flowers and leaves, like a long-kept private mark.",
     "look": "The subject keeps only its core identifying features, simplified into a rounded, gentle outline and lightly encircled by flowers, leaves, a halo or natural motifs like a protective layer; the plants speak of companionship, growth or memory rather than being scattered decoration. It is drawn with fine hand lines, soft watercolour, light paper texture and imperfect edges, a little naïve yet restrained. Colours come from the photo and are tuned into a few clear, friendly ones such as powder blue, misty violet, cream, plant green, pale yellow and soft coral. This one small symbol is the only centre, sitting centred, off-centre or gently floating in wide white space, with perhaps one very short word or tiny note nearby.",
     "traits": ["Botanical emblem", "Symbolic mark", "Plant surround", "Small symbol", "Extreme white space", "Soft watercolour"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "植物の紋章",
-    "tagline": "写真の主役を、花と葉に囲まれた小さな紋章にします。長く大切にされてきた個人の印のように。",
+    "name": "細枝の小さな花環・水彩の手描き・花屋の封緘ラベル",
+    "old_name": "植物の紋章",
+    "open": "開いた細枝の花環が、花や草を紙の中央にそっと集めています。下にはとても小さな文字も添えられていて、アロマボトルに貼られた手作りの小さなラベルのようです。",
+    "points": [
+      {
+        "title": "花環の上に小さなすき間",
+        "text": "麦畑の絵では、選び出した3本の穂が中央にぎゅっと寄り、外側の2つの細い弧は上で途切れています。麦粒も線の外へ少し飛び出しています。上の切れ目と外へ出た麦粒のおかげで、花環全体がすっと軽やかに見えます。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "環の上の暖かな黄色は借りもの",
+        "text": "ハスの絵では、環の口の中央に小さな金色の円がひとつ置かれ、下のハスと上下で向き合っています。この暖かな黄色は、元の写真で花びらの下に差していた光から取った色です。花の下の黄色と上下につながり、ピンクのハスと「心向光」（心を光へ向ける）をひとつに結びつけています。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "中央に置く主役は1本だけにして、図柄を紙面の半分より小さくします。外側の細枝は上にすき間を残して囲み、小さな文字は少し離して下に置きます。余白をたっぷり取り、円を閉じきらないことで、図柄に自然な手作り感が生まれ、硬い印象になりません。",
+    "trick_prompt": "生成り色の水彩紙に大きな余白。中央に淡彩で単一の主役を描き、画面の半分より小さくする。外側は細枝または切れ目のある弧線で開いた円環に囲み、色は主役から抽出する。下部に間隔をあけて、とても小さな文字を添える。",
+    "when": "花や草の枝葉を撮るときに使います。たとえばバラ、イチョウ、ローズマリーや、貝殻、果実などの小物にも向いています。",
+    "tagline": "写真の主役を花や葉に囲まれた小さなエンブレムにまとめ、そっと残された個人的な印のように仕上げます。",
     "look": "主役はいちばん大切な特徴だけを残し、丸くやさしい輪郭に簡略化して、花、枝葉、光の輪、自然の文様でそっと囲み、守るような層をつくります。植物は寄り添い、育ち、記憶を表すもので、ただ散らした飾りではありません。細やかな手描きの線、やわらかな水彩、うっすらとした紙の目、不完全な縁で描き、少し素朴ながら控えめです。色は写真から取り、パウダーブルー、霧のような紫、生成り、草の緑、淡い黄色、やわらかなコーラルなど、澄んで親しみやすい数色にします。この小さな記号だけが唯一の中心で、中央に、あるいは少しずらして、広い余白にそっと浮かびます。そばにごく短い言葉や小さな注記を添えることもできます。",
-    "traits": ["植物の紋章", "象徴的なマーク", "植物の囲み", "小さな記号", "極端な余白", "やわらかな水彩"],
+    "traits": ["植物のエンブレム", "象徴的な印", "植物に囲まれた構図", "小さなシンボル", "たっぷりした余白", "やわらかな水彩"],
     "good": [
       "マークにしやすい一つの主役：キツネ、フクロウ、ティーポット、小屋",
       "寄り添いや見守りを感じるもの：ペット、子どもの後ろ姿、若い苗木",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "식물 휘장",
-    "tagline": "사진 속 주인공을 꽃과 잎에 둘러싸인 작은 휘장으로 만듭니다. 오래 간직해 온 개인의 표식처럼.",
+    "name": "가는 가지 화환 · 수채화 손그림 · 꽃가게 봉인 라벨",
+    "old_name": "식물 휘장",
+    "open": "입구가 트인 가는 가지 화환이 꽃과 풀을 종이 한가운데로 모아줘요. 아래에는 아주 작은 글씨가 놓여 있어 디퓨저 병에 붙은 손수 만든 라벨 같아요.",
+    "points": [
+      {
+        "title": "화환 꼭대기에 숨통을 틔웠어요",
+        "text": "밀밭 그림에서는 골라낸 밀 이삭 세 줄기가 가운데에 촘촘히 모여 있어요. 바깥쪽의 가는 호 두 줄은 꼭대기에서 끊겨 있고, 밀알 몇 개는 선 밖으로 흩어졌어요. 꼭대기의 틈과 선을 벗어난 밀알 덕분에 화환이 한결 가벼워 보여요.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "고리 꼭대기의 따뜻한 노랑은 빌려왔어요",
+        "text": "연꽃 그림은 고리 입구 한가운데에 작은 금빛 원을 찍어 아래 연꽃과 위아래로 짝을 이루게 했어요. 이 따뜻한 노랑은 원본 사진에서 꽃잎 아래쪽에 비친 빛을 가져온 거예요. 꽃 아래의 노랑과 위아래로 이어지면서 분홍 연꽃과 '心向光'(마음은 빛을 향해)을 하나로 이어줘요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "주인공 하나만 골라 가운데 두고, 그림에서 차지하는 면적을 절반보다 작게 해요. 바깥쪽 가는 가지는 꼭대기에 틈을 남겨 열린 고리로 만들고, 작은 글씨는 아래쪽에 간격을 두고 놓아요. 여백을 넉넉히 두고 고리를 닫지 않으면 그림이 손으로 만든 듯 자연스러워지고 딱딱해 보이지 않아요.",
+    "trick_prompt": "미색 수채화 종이에 넓은 여백을 두고, 중앙에 주인공 하나를 담채로 그려 화면의 절반보다 작게 배치하기. 바깥쪽은 가는 가지나 끊긴 호로 열린 고리를 만들고, 주인공에서 뽑아낸 색을 사용해 아래쪽에 간격을 두고 아주 작은 글씨 배치하기",
+    "when": "장미, 은행잎, 로즈마리 같은 꽃과 풀, 가지와 잎을 찍을 때 써요. 조개껍데기나 열매처럼 작은 물건을 찍을 때도 잘 맞아요.",
+    "tagline": "사진 속 주인공을 꽃과 잎이 감싸는 작은 식물 문장으로 담아, 간직해 온 사적인 인장처럼 보여요.",
     "look": "주인공은 가장 핵심적인 특징만 남겨 둥글고 다정한 윤곽으로 단순화하고, 꽃, 가지와 잎, 빛의 고리, 자연 문양으로 살며시 감싸 지켜 주는 층을 만듭니다. 식물은 곁에 있음, 자람, 기억을 말하며 아무렇게나 흩뿌린 장식이 아닙니다. 섬세한 손그림 선, 부드러운 수채, 옅은 종이 결, 불완전한 가장자리로 그려 조금 천진하지만 절제되어 있습니다. 색은 사진에서 가져와 파우더 블루, 안개 낀 보라, 크림색, 풀빛 초록, 연노랑, 부드러운 코랄처럼 맑고 친근한 몇 가지로 맞춥니다. 이 작은 기호 하나만이 중심이며, 가운데나 살짝 비켜서 넓은 여백에 가볍게 떠 있고, 옆에 아주 짧은 단어나 작은 메모를 둘 수 있습니다.",
-    "traits": ["식물 휘장", "상징 마크", "식물로 감싸기", "작은 기호", "극단적 여백", "부드러운 수채"],
+    "traits": ["식물 문장", "상징 기호", "식물로 둘러싼 구도", "작은 기호", "여백을 극대화한 구성", "부드러운 수채화"],
     "good": [
       "마크로 만들기 좋은 주인공 하나: 여우, 부엉이, 찻주전자, 오두막",
       "곁에 있음이나 지켜 줌이 느껴지는 대상: 반려동물, 아이의 뒷모습, 어린 묘목",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الشعار النباتي",
-    "tagline": "يحوّل عنصر صورتك إلى شعار صغير تحتضنه الزهور والأوراق، كعلامة شخصية محفوظة منذ سنوات.",
+    "name": "إكليل أغصان رفيعة · ألوان مائية يدوية · ملصق لمحل زهور",
+    "old_name": "الشعار النباتي",
+    "open": "إكليل من الأغصان الرفيعة يترك فجوة، ويجمع النباتات في وسط الورقة. وتحته كتابة صغيرة جداً، فيبدو كملصق خاص مصنوع يدوياً على زجاجة عطر منزلي.",
+    "points": [
+      {
+        "title": "فتحة صغيرة عند أعلى الإكليل",
+        "text": "في صورة حقل القمح، تجتمع ثلاث سنابل بإحكام في الوسط، لكن قوسين رفيعين من الحلقة الخارجية ينقطعان عند أعلاها، كما تتطاير حبات قمح خارج الخط. هذا الانقطاع في الأعلى، مع حبات القمح التي خرجت عن الحلقة، يجعلها تبدو أكثر انفتاحاً وخفةً.",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "صفرة دافئة مستعارة أعلى الحلقة",
+        "text": "في صورة زهرة اللوتس، وُضعت دائرة ذهبية صغيرة في وسط فتحة الحلقة، بمحاذاة زهرة اللوتس أسفلها. هذا الأصفر الدافئ مأخوذ من الضوء الظاهر أسفل بتلات الزهرة في الصورة الأصلية. ومع اتصال الدائرة بالأصفر عند قاعدة الزهرة، تربط بصرياً بين زهرة اللوتس الوردية والعبارة «心向光» (قلب يتّجه نحو الضوء).",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "اختر عنصراً رئيسياً واحداً وضعه في الوسط بحيث يشغل أقل من نصف مساحة الورق. اترك فتحة أعلى الحلقة الخارجية المصنوعة من الأغصان الرفيعة، وافصل الكتابة الصغيرة جداً في الأسفل عن الرسم بمسافة. مع ترك مساحة فارغة كافية وعدم إغلاق الحلقة تماماً، يكتسب الرسم طابعاً يدوياً من دون أن يبدو جامداً.",
+    "trick_prompt": "ورق ألوان مائية بلون عاجي مع مساحة بيضاء واسعة، عنصر رئيسي واحد مرسوم في الوسط بألوان مائية خفيفة، يشغل أقل من نصف الصورة؛ أغصان رفيعة أو أقواس مفتوحة تكوّن حوله حلقة، بألوان مستخلصة من العنصر الرئيسي، وكتابة صغيرة جداً في الأسفل تفصلها عنه مسافة.",
+    "when": "يُستخدم هذا الأسلوب عند تصوير النباتات وأغصانها، مثل الورد والجنكة وإكليل الجبل، أو أشياء صغيرة مثل الأصداف والثمار.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى شارة صغيرة تحتضنها الأزهار والأوراق، كأنها علامة شخصية محفوظة بعناية.",
     "look": "لا يحتفظ العنصر إلا بملامحه الأساسية، ويُبسَّط إلى خط خارجي مستدير لطيف تحيط به بخفة زهور أو أغصان وأوراق أو هالة أو زخارف طبيعية كطبقة حماية؛ فالنباتات هنا تعبّر عن الرفقة أو النمو أو الذكرى ولا تُنثر للزينة. يُرسم بخطوط يدوية دقيقة وألوان مائية ناعمة وملمس ورق خفيف وحواف غير متقنة، فيه شيء من الفطرية مع التحفّظ. تُؤخذ الألوان من الصورة وتُضبط في ألوان قليلة صافية ودودة مثل الأزرق البودري والبنفسجي الضبابي والكريمي وأخضر النبات والأصفر الباهت والمرجاني الناعم. هذا الرمز الصغير هو المركز الوحيد، في الوسط أو بعيداً عنه قليلاً أو طافياً بلطف في فراغ أبيض واسع، وقد تجاوره كلمة قصيرة جداً أو ملاحظة صغيرة.",
-    "traits": ["شعار نباتي", "علامة رمزية", "إحاطة نباتية", "رمز صغير", "فراغ أبيض شديد", "ألوان مائية ناعمة"],
+    "traits": ["شارة نباتية", "علامة رمزية", "إحاطة نباتية", "رمز صغير", "مساحة بيضاء واسعة جداً", "ألوان مائية ناعمة"],
     "good": [
       "عنصر واحد يصلح علامةً: ثعلب، بومة، إبريق شاي، كوخ",
       "عناصر توحي بالرفقة أو الرعاية: حيوان أليف، طفل من الخلف، شتلة صغيرة",
